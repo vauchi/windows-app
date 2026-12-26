@@ -811,6 +811,10 @@ test:screen-catalog:
 # Record new baselines — manual job, commits via PROJECT_ACCESS_TOKEN.
 test:snapshots:record:
   stage: test
+  # vci07-ok: #807 S1 environment declaration before release-tier runner rollout
+  environment:
+    name: bot-push
+    action: prepare
   needs: []
   cache:
     key:
