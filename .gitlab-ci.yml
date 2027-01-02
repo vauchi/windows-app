@@ -811,7 +811,7 @@ test:screen-catalog:
 # Record new baselines — manual job, commits via PROJECT_ACCESS_TOKEN.
 test:snapshots:record:
   stage: test
-  # vci07-ok: #807 S1 environment declaration before release-tier runner rollout
+  # vci07-ok: manual main-only baseline recorder on a test-tier runner; no release-tier runner exists for this platform, so it stays a documented exception (vauchi/private#807, owner decision 2027-01-02)
   environment:
     name: bot-push
     action: prepare
